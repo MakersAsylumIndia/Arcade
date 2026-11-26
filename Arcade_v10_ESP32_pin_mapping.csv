@@ -1,0 +1,26 @@
+Signal,Old Nano Pin,New ESP32 GPIO,Header / Connector Pin,Direction,Notes
+I2C SDA,A4,GPIO21,J1.3 J2.3 OLED1.4,Bidir,Default I2C. Pull-up R2 to 3V3
+I2C SCL,A5,GPIO22,J1.4 J2.4 OLED1.3,Bidir,Default I2C. Pull-up R1 to 3V3
+LCD SCK,D13,GPIO18,LCD1.6,Out,VSPI default. No divider needed
+LCD MOSI,D11,GPIO23,LCD1.5,Out,VSPI default. No divider needed
+LCD MISO,D12,GPIO19,J18/J19 only,In,Not used by the display. Kept for SPI parity
+LCD CS,D10,GPIO5,LCD1.2,Out,Strapping pin; fine as output to the LCD
+LCD DC,D8,GPIO16,LCD1.3 J6.1,Out,Shared with J6 as on the Nano
+LCD RES,D9,GPIO17,LCD1.4 J10.1,Out,Shared with J10 as on the Nano
+LCD BL,-,-,LCD1.1,-,Left unconnected as in the original
+BUTTON2,D2,GPIO13,J3.1 J17.3,In,Internal pull-up
+BUTTON3,D4,GPIO14,J4.1 J17.5,In,Internal pull-up
+TRIGGER,D7,GPIO25,J5.1 J17.7,Out,3.3V drive is normally fine for HC-SR04
+ECHO,D6,GPIO26,J9.1 J17.6 (via divider),In,HC-SR04 echo is 5V: 10k series + 20k to GND (R18/R19)
+BUZZER,D3,GPIO27,J7.1 J17.4,Out (PWM),LEDC PWM. BC547 driver stays on 5V
+HAPTIC MOTOR,D5,GPIO4,J8.1 J50.3,Out (PWM),LEDC PWM. Check motor module accepts 3.3V signal
+POTENTIOMETER,A0,GPIO34,J17.2,In (ADC1),Input-only pin. Reference pot to 3V3
+LDR,A1,GPIO35,J17.1,In (ADC1),Input-only pin. Reference divider to 3V3
+Analog header,A2,GPIO32,J13.1,In (ADC1),
+Analog header,A3,GPIO33,J14.1,In (ADC1),
+Analog header,A6,GPIO36 (VP),J11.1,In (ADC1),Input-only pin
+Analog header,A7,GPIO39 (VN),J12.1,In (ADC1),Input-only pin
+Serial RX,D0,GPIO3 (RX0),J34,In,Shared with USB serial and flashing
+Serial TX,D1,GPIO1 (TX0),J35,Out,Shared with USB serial and flashing
+Reset,RST,EN,J32 J33,In,
+AREF,AREF,none,-,-,No ESP32 equivalent. Remove from J18

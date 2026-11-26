@@ -32,3 +32,9 @@ fp-info-cache
 
 # Version Control History
 /.history
+
+# Python virtual environments
+env/
+
+# FreeCAD backup files
+*.FCBak
