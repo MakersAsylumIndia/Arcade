@@ -38,3 +38,20 @@ env/
 
 # FreeCAD backup files
 *.FCBak
+
+# --- KiCad / FreeCAD local, lock and backup files (added 2026-12-11) ---
+# KiCad local view settings (keep *.kicad_pro: it is the project file)
+*.kicad_prl
+# KiCad local history, backups, caches, autosaves, locks
+.history/
+.history
+*.lck
+\#auto_saved_files\#
+rescue-backup/
+*.kicad_sch-bak
+*-bak
+# FreeCAD backups
+*.FCStd1
+# LibreOffice / office lock files
+.~lock.*#
+~$*
